@@ -1,4 +1,5 @@
 set -e
+sudo apt-get update && sudo apt-get install -y imagemagick
 mkdir -p www && cp index.html www/
 npm install
 npx cap add android
